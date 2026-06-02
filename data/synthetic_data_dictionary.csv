@@ -1,0 +1,15 @@
+variable,type,description,notes
+case_id,String,Synthetic case identifier,No relation to real patients
+simulated_date,Date,Synthetic operational date,Used for chronological split
+procedure,Categorical,High-level synthetic cardiac procedure class,No diagnosis or patient pathology
+standard_duration,Numeric,Procedure baseline duration in minutes,Simulation input
+complexity_index,Numeric,"Synthetic operational complexity proxy, 1.0-5.0",Not patient physiology
+surgeon_profile,Categorical,Synthetic surgeon profile,De-identified simulation label only
+surgeon_speed_factor,Numeric,Synthetic duration multiplier,Operational variance only
+anesthesia_team,Categorical,Synthetic anesthesia team label,Simulation label only
+team_familiarity,Numeric,Synthetic score from 0.10 to 0.98,Soft constraint and modest duration modifier
+special_equipment,Binary,Whether specialized equipment is required,Used for equipment non-overlap
+scheduled_start_hour,Numeric,Planned start time as decimal hour,Operational scheduling input
+emergency_pressure,Integer,Synthetic same-day disruption count,Poisson-generated pressure proxy
+icu_state,Categorical,Low/moderate/high ICU availability state,Downstream capacity state
+actual_duration_min,Numeric,Simulated actual duration in minutes,Synthetic target variable

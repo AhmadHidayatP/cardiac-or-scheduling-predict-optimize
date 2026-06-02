@@ -1,0 +1,53 @@
+random_seed: 20260602
+n_records: 50000
+simulation_horizon_months: 24
+train_ratio: 0.70
+validation_ratio: 0.15
+test_ratio: 0.15
+
+procedure_mix:
+  isolated_CABG: 0.30
+  valve_surgery: 0.22
+  CABG_valve: 0.18
+  aortic_root_arch: 0.14
+  LVAD_VAD: 0.10
+  transplant: 0.06
+
+baseline_duration_minutes:
+  isolated_CABG: 205
+  valve_surgery: 220
+  CABG_valve: 290
+  aortic_root_arch: 340
+  LVAD_VAD: 370
+  transplant: 420
+
+complexity_index:
+  distribution: scaled_beta
+  alpha: 2.1
+  beta: 2.6
+  min: 1.0
+  max: 5.0
+
+surgeon_profiles:
+  n_profiles: 18
+  speed_multiplier_mean: 1.00
+  speed_multiplier_sd: 0.075
+  min: 0.85
+  max: 1.20
+
+team_familiarity:
+  mean: 0.68
+  sd: 0.18
+  min: 0.10
+  max: 0.98
+
+optimization:
+  block_start_hour: 7.5
+  block_end_hour: 16.0
+  time_step_minutes: 15
+  turnover_minutes: 30
+  overtime_weight: 5.0
+  underutilization_weight: 1.0
+  icu_conflict_weight: 1000.0
+  equipment_conflict_weight: 1000.0
+  soft_constraint_weight: 0.35

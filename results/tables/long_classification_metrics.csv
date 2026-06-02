@@ -1,0 +1,5 @@
+metric,value,interpretation
+Long-class precision,0.8745,Most Long-risk warnings corresponded to true Long cases
+Long-class recall,0.951,The framework flagged most cases exceeding 240 minutes
+Long-class F1-score,0.9111,Balanced Long-class detection performance
+Long false-negative rate,0.049,Residual risk of underestimating truly Long cases

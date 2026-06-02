@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+models/
+data/synthetic_cardiac_or_records.csv

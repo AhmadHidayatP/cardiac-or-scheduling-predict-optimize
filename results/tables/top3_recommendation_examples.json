@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "challenging_long_case",
+    "case_profile": {
+      "procedure": "Combined CABG + valve replacement",
+      "complexity_index": 4.6,
+      "predicted_duration_min": 318,
+      "adaptive_buffer_min": 25,
+      "optimizer_duration_min": 343,
+      "category": "Long"
+    },
+    "recommendations": [
+      {
+        "rank": 1,
+        "slot": "Tuesday 07:30",
+        "room": "OR 3",
+        "equipment": "Available",
+        "icu": "Confirmed",
+        "objective_value": 18.4,
+        "overtime_risk_percent": 4.8
+      },
+      {
+        "rank": 2,
+        "slot": "Wednesday 08:00",
+        "room": "OR 1",
+        "equipment": "Available",
+        "icu": "Confirmed",
+        "objective_value": 27.9,
+        "overtime_risk_percent": 8.6
+      },
+      {
+        "rank": 3,
+        "slot": "Thursday 12:00",
+        "room": "OR 2",
+        "equipment": "Tight turnover",
+        "icu": "Limited window",
+        "objective_value": 61.7,
+        "overtime_risk_percent": 24.9
+      }
+    ]
+  },
+  {
+    "scenario": "routine_medium_case",
+    "case_profile": {
+      "procedure": "Isolated CABG",
+      "complexity_index": 2.8,
+      "predicted_duration_min": 196,
+      "adaptive_buffer_min": 8,
+      "optimizer_duration_min": 204,
+      "category": "Medium"
+    },
+    "recommendations": [
+      {
+        "rank": 1,
+        "slot": "Monday 10:30",
+        "room": "OR 1",
+        "equipment": "Available",
+        "icu": "Confirmed",
+        "objective_value": 9.6,
+        "overtime_risk_percent": 2.1
+      },
+      {
+        "rank": 2,
+        "slot": "Tuesday 07:30",
+        "room": "OR 2",
+        "equipment": "Available",
+        "icu": "Confirmed",
+        "objective_value": 13.8,
+        "overtime_risk_percent": 1.7
+      },
+      {
+        "rank": 3,
+        "slot": "Monday 13:00",
+        "room": "OR 4",
+        "equipment": "Available",
+        "icu": "Likely available",
+        "objective_value": 24.5,
+        "overtime_risk_percent": 7.4
+      }
+    ]
+  }
+]

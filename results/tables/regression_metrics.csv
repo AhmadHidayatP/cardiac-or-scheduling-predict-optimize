@@ -1,0 +1,7 @@
+model,MAE_min,RMSE_min,R2,within_20_percent
+Procedure-mean heuristic,31.36,39.7,0.762,0.8075
+Ridge baseline,17.97,22.52,0.923,0.9585
+Random Forest,18.93,23.86,0.914,0.9495
+XGBoost,18.88,23.71,0.915,0.9445
+LightGBM final model,17.02,21.32,0.931,0.9616
+Weighted ensemble comparator,17.8,22.34,0.924,0.9531

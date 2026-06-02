@@ -1,0 +1,5 @@
+buffer_strategy,underutilization_h_or_day,overtime_h_or_day,long_false_negative_rate
+No buffer,1.18,0.52,0.091
+Fixed +10 min,1.26,0.43,0.074
+Adaptive buffer by duration category,1.4,0.35,0.049
+Conservative +30 min,1.78,0.22,0.032
